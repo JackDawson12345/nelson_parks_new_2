@@ -43,11 +43,11 @@ namespace :users do
       )
 
       if park_name == 'Sycamores'
-        Pitch.create(pitch_number: plot_number, park_id: 7, pitch_type: 'Static', status: 'Occupied', user_id: user.id)
+        Pitch.create(pitch_number: plot_number, park_id: 3, pitch_type: 'Static', status: 'Occupied', user_id: user.id)
       elsif park_name == 'Bell Aire'
-        Pitch.create(pitch_number: plot_number, park_id: 6, pitch_type: 'Static', status: 'Occupied', user_id: user.id)
+        Pitch.create(pitch_number: plot_number, park_id: 2, pitch_type: 'Static', status: 'Occupied', user_id: user.id)
       elsif park_name == 'Florida Keys'
-        Pitch.create(pitch_number: plot_number, park_id: 5, pitch_type: 'Static', status: 'Occupied', user_id: user.id)
+        Pitch.create(pitch_number: plot_number, park_id: 1, pitch_type: 'Static', status: 'Occupied', user_id: user.id)
       end
 
     end
