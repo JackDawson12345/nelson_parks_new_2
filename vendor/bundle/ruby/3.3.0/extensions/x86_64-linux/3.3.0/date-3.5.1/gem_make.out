@@ -1,0 +1,24 @@
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/date-3.5.1/ext/date
+/tmp/build_e0ae601d/vendor/ruby-3.3.9/bin/ruby extconf.rb
+checking for rb_category_warn()... yes
+checking for timezone in time.h with  -Werror... yes
+checking for altzone in time.h with  -Werror... no
+creating Makefile
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-fbf53u sitelibdir\=./.gem.20260622-271-fbf53u clean
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-fbf53u sitelibdir\=./.gem.20260622-271-fbf53u
+compiling date_core.c
+compiling date_parse.c
+compiling date_strftime.c
+compiling date_strptime.c
+linking shared-object date_core.so
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-fbf53u sitelibdir\=./.gem.20260622-271-fbf53u install
+/usr/bin/install -c -m 0755 date_core.so ./.gem.20260622-271-fbf53u
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/date-3.5.1/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-fbf53u sitelibdir\=./.gem.20260622-271-fbf53u clean

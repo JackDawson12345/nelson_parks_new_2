@@ -1,0 +1,18 @@
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+/tmp/build_e0ae601d/vendor/ruby-3.3.9/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-vfgi7t sitelibdir\=./.gem.20260622-271-vfgi7t clean
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-vfgi7t sitelibdir\=./.gem.20260622-271-vfgi7t
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-vfgi7t sitelibdir\=./.gem.20260622-271-vfgi7t install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260622-271-vfgi7t/racc
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-vfgi7t sitelibdir\=./.gem.20260622-271-vfgi7t clean

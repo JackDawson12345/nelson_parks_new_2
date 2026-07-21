@@ -1,0 +1,18 @@
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/cgi-0.5.1/ext/cgi/escape
+/tmp/build_e0ae601d/vendor/ruby-3.3.9/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-aav071 sitelibdir\=./.gem.20260622-271-aav071 clean
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-aav071 sitelibdir\=./.gem.20260622-271-aav071
+compiling escape.c
+linking shared-object cgi/escape.so
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-aav071 sitelibdir\=./.gem.20260622-271-aav071 install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260622-271-aav071/cgi
+
+current directory: /tmp/build_e0ae601d/vendor/bundle/ruby/3.3.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260622-271-aav071 sitelibdir\=./.gem.20260622-271-aav071 clean

@@ -76,8 +76,13 @@
           <%= reading.user.full_name %>
         </td>
 
-        <td class="px-4 py-3 text-sm text-gray-700">
+        <td class="px-4 py-3 text-xs text-gray-700">
           <%= reading.pitch.pitch_number %>
+          <%= {
+                "Florida Keys" => "FK",
+                "Bell Aire" => "BA",
+                "Sycamores" => "SYC"
+              }[reading.pitch.park.name] %>
         </td>
 
         <td class="px-4 py-3 text-sm text-gray-700">

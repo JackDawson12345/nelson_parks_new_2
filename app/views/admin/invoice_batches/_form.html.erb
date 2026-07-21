@@ -63,8 +63,9 @@
     <div class="w-1/2">
       <%= form.label :start_date, class: "block text-sm font-medium text-[#17261f]" %>
 
+
       <%= form.date_field :start_date,
-                          value: invoice_batch.start_date || Time.zone.today.beginning_of_month,
+                          value: invoice_batch.start_date || ('08/' + (Time.zone.today.month - 1).to_s + '/' + Time.zone.today.year.to_s).to_date,
                           required: true,
                           class: "mt-1 w-full rounded border px-3 py-2 text-sm" %>
     </div>
@@ -73,7 +74,7 @@
       <%= form.label :end_date, class: "block text-sm font-medium text-[#17261f]" %>
 
       <%= form.date_field :end_date,
-                          value: invoice_batch.end_date || Time.zone.today.end_of_month,
+                          value: invoice_batch.end_date || ('08/' + (Time.zone.today.month ).to_s + '/' + Time.zone.today.year.to_s).to_date,
                           required: true,
                           class: "mt-1 w-full rounded border px-3 py-2 text-sm" %>
     </div>

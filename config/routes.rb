@@ -49,6 +49,10 @@ Rails.application.routes.draw do
     get '/exports/clients_export', to: 'exports#clients_export', as: :clients_export
     get '/exports/meter_reading_export', to: 'exports#meter_reading_export', as: :meter_reading_export
     get '/exports/pitch_fees_export', to: 'exports#pitch_fees_export', as: :pitch_fees_export
+    get '/exports/utilities_export', to: 'exports#utilities_export', as: :utilities_export
+    get '/exports/late_payments_export', to: 'exports#late_payments_export', as: :late_payments_export
+    get '/exports/lodge_payments_export', to: 'exports#lodge_payments_export', as: :lodge_payments_export
+    get '/exports/invoices_export', to: 'exports#invoices_export', as: :invoices_export
 
     resources :invoices
 

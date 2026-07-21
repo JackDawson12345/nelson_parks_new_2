@@ -7,8 +7,8 @@
 
     <%= form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
       <div class="field mb-4">
-        <p class="text-sm/[14px] font-semibold mb-2"><%= f.label :email %></p>
-        <%= f.email_field :email, autofocus: true, autocomplete: "email", class: 'border rounded h-10 w-full bg-[#f9fafb]' %>
+        <%= f.label :login, "Email or username", class: 'text-sm/[14px] font-semibold mb-2' %>
+        <%= f.text_field :login, autocomplete: "username", class: 'border rounded h-10 w-full bg-[#f9fafb]' %>
       </div>
 
       <div class="field mb-4">
